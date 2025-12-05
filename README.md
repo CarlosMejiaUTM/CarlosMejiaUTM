@@ -2,7 +2,7 @@
 ### Desarrollador de Software | Backend Specialist & Mobile Developer
 📍 *Mérida, Yucatán*
 
-Soy estudiante de Ingeniería en Desarrollo y Gestión de Software (IDGS). Me especializo en la creación de **arquitecturas backend robustas y escalables**, con un fuerte enfoque en buenas prácticas (SOLID, Modularidad) y desarrollo de aplicaciones web que resuelven problemas reales.
+Soy estudiante de Ingeniería en Desarrollo y Gestión de Software (IDGS). Me especializo en la creación de **arquitecturas backend robustas y escalables**, con un fuerte enfoque en buenas prácticas (SOLID, Modularidad) y desarrollo de aplicaciones que resuelven problemas reales.
 
 ---
 
@@ -16,7 +16,7 @@ Soy estudiante de Ingeniería en Desarrollo y Gestión de Software (IDGS). Me es
 **Frameworks & Herramientas:**
 ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
-![Socket.io](https://img.shields.io/badge/-Socket.io-010101?style=flat&logo=socket.io&logoColor=white)
+![Stripe](https://img.shields.io/badge/-Stripe-008CDD?style=flat&logo=stripe&logoColor=white)
 ![JWT](https://img.shields.io/badge/-JWT-000000?style=flat&logo=json-web-tokens&logoColor=white)
 
 **Bases de Datos & Cloud:**
@@ -30,29 +30,35 @@ Soy estudiante de Ingeniería en Desarrollo y Gestión de Software (IDGS). Me es
 ### 1. FireMonitor API (Sistema de Monitoreo en Tiempo Real)
 *Arquitectura Modular | NestJS | WebSockets*
 
-Backend diseñado bajo principios de arquitectura profesional y modularidad extrema. Actúa como la fuente de verdad para un sistema de detección y alertas.
-* **Tech:** NestJS, TypeScript, Firestore, Socket.IO (para eventos en tiempo real).
-* **Key Features:** Inyección de dependencias, validación automática con DTOs, autenticación JWT/Passport y arquitectura orientada a eventos.
-* **Extra:** También desarrollé el Frontend de esta aplicación.
+Backend diseñado bajo principios de arquitectura profesional y modularidad extrema. Actúa como la fuente de verdad para un sistema de detección y alertas. También desarrollé el cliente web para la visualización.
+* **Tech:** NestJS, TypeScript, Firestore, Socket.IO.
+* **Key Features:** Inyección de dependencias, DTOs, Auth JWT y eventos en tiempo real.
 
-🔗 **[Ver Código / Documentación]((https://github.com/CarlosMejiaUTM/FireMonitorApi))**
+🔗 **[Ver Código / Documentación](https://github.com/CarlosMejiaUTM/FireMonitorApi)**
 
-### 2. Nublink (Asistente de Compras Inteligente)
+### 2. FlowFit (Gestión de Gimnasios)
+*Backend & Pagos | Integración Stripe*
+
+Sistema administrativo integral para gimnasios. Mi rol se centró en el desarrollo del Backend y la lógica financiera.
+* **Key Features:** Gestión de suscripciones y membresías, integración con la pasarela de pagos **Stripe** para cobros seguros automatizados.
+
+🔗 **[Ver Backend](https://github.com/CristoferPadilla/flowfitvue/tree/API)**
+
+### 3. Renacimiento Maya (Turismo Yucatán)
+*Fullstack | API REST & Web App*
+
+Plataforma para la promoción turística del estado. Desarrollé tanto la **API REST** como la **Aplicación Web**.
+* **Tech:** Node.js, Express, MongoDB, ImgBB (Cloud Images).
+* **Key Features:** CRUD de zonas, sistema de reviews (calificaciones), favoritos y despliegue web.
+
+🔗 **[Ver API (Repo)](https://github.com/CarlosMejiaUTM/RenacimientoMaya)** | 🔗 **[Ver Web (Demo)](https://github.com/CarlosMejiaUTM/RenacimientoMaya/tree/gh-pages)**
+
+### 4. Nublink (Asistente de Compras Inteligente)
 *Aplicación Móvil | Geolocalización | UX/UI*
 
-Aplicación móvil diseñada para mejorar la experiencia de compra del usuario. Funciona como un asistente inteligente que proporciona información de productos y disponibilidad basada en la ubicación del usuario.
-* **Enfoque:** Solución práctica para conectar usuarios con inventarios locales en Mérida.
+Aplicación móvil diseñada para conectar usuarios con inventarios locales en Mérida mediante geolocalización.
 
 🔗 **[Ver Proyecto](https://github.com/CarlosMejiaUTM/NublinkWeb)**
-
-### 3. API Zonas Turísticas de Yucatán
-*RESTful API | Node.js | MongoDB*
-
-API robusta para la gestión y promoción del turismo en el estado. Permite a los usuarios descubrir, calificar y guardar sus destinos favoritos.
-* **Tech:** Node.js, Express, Mongoose, ImgBB (Cloud Images).
-* **Key Features:** CRUD completo, subida de imágenes a la nube, filtrado por municipios, sistema de reviews y recuperación de contraseñas segura.
-
-🔗 **[Ver Código]([LINK_AL_REPO_TURISMO](https://github.com/CarlosMejiaUTM/RenacimientoMaya))**
 
 ---
 
